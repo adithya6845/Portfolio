@@ -1,25 +1,34 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import { About } from "@/components/site/About";
+import { Achievements } from "@/components/site/Achievements";
+import { Contact, Footer } from "@/components/site/Contact";
+import { Hero } from "@/components/site/Hero";
+import { Nav } from "@/components/site/Nav";
+import { Projects } from "@/components/site/Projects";
+import { Skills } from "@/components/site/Skills";
+import { Stats } from "@/components/site/Stats";
+import { Timeline } from "@/components/site/Timeline";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="grain relative min-h-screen bg-ink">
+      <a
+        href="#work"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:bg-gold focus:px-4 focus:py-2 focus:text-ink"
+      >
+        Skip to selected work
+      </a>
+      <Nav />
       <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
+        <Hero />
+        <Stats />
+        <Projects />
+        <Achievements />
+        <Timeline />
+        <Skills />
+        <About />
+        <Contact />
       </main>
+      <Footer />
     </div>
   );
 }
