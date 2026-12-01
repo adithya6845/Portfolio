@@ -120,7 +120,7 @@ export function Hero() {
               </a>
             </div>
 
-            <dl className="mt-12 grid max-w-xl grid-cols-3 gap-4 border-t border-white/10 pt-6">
+            <dl className="mt-12 grid max-w-xl grid-cols-2 gap-4 border-t border-white/10 pt-6 sm:grid-cols-3">
               {[
                 { k: "Currently", v: "CSE (AI & ML), 3rd year" },
                 { k: "Last role", v: "Engineer Intern, Vayu Aarambh" },

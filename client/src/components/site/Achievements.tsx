@@ -31,7 +31,7 @@ function PlaceBadge({ place }: { place: Award["place"] }) {
 
 function LedgerRow({ award, position }: { award: Award; position: number }) {
   return (
-    <li className="group grid grid-cols-[2rem_3.6rem_1fr_auto] items-center gap-x-3 gap-y-1 border-b border-ink/12 py-4 transition-colors duration-300 hover:bg-ink/[0.035] md:grid-cols-[2rem_3.8rem_1.5fr_1.25fr_auto] md:gap-x-5 md:py-5">
+    <li className="group grid grid-cols-[2rem_3.6rem_1fr] items-center gap-x-3 gap-y-1 border-b border-ink/12 py-4 transition-colors duration-300 hover:bg-ink/[0.035] md:grid-cols-[2rem_3.8rem_1.5fr_1.25fr_auto] md:gap-x-5 md:py-5">
       <span className="mono text-[10px] text-ink/35">{String(position).padStart(2, "0")}</span>
       <PlaceBadge place={award.place} />
       <div className="min-w-0">
@@ -44,7 +44,7 @@ function LedgerRow({ award, position }: { award: Award; position: number }) {
         <div className="mono mt-1 text-[10px] leading-snug text-ink/50 md:hidden">{award.host}</div>
       </div>
       <div className="mono hidden text-[10px] leading-snug text-ink/50 md:block">{award.host}</div>
-      <div className="text-right">
+      <div className="col-start-3 row-start-2 text-left md:col-start-auto md:row-start-auto md:text-right">
         <div className="text-[13px] font-medium tabular-nums text-ink">{award.prize}</div>
         {award.prizeNote && (
           <div className="mono mt-0.5 text-[9px] uppercase tracking-[0.06em] text-ink/45">{award.prizeNote}</div>
